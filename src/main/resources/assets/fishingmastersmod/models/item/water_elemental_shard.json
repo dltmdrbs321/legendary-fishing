@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "fishingmastersmod:item/water_elemental_shard"
-  }
-}
