@@ -15,11 +15,6 @@ import net.minecraftforge.fml.common.Mod;
 @Mod.EventBusSubscriber(modid = FishingMastersMod.MODID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class ClientModEvents {
     @SubscribeEvent
-    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerEntityRenderer(EntityInit.SEASHELL.get(), SeaShellRenderer::new);
-        event.registerEntityRenderer(EntityInit.CHAIR.get(), ChairRenderer::new);
-    }
-    @SubscribeEvent
     public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event){
         event.registerLayerDefinition(SeaShellModel.LAYER_LOCATION, SeaShellModel::createBodyLayer);
 

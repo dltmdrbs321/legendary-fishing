@@ -35,9 +35,6 @@ public class CreativeTabInit {
 
     @SubscribeEvent
     public static void BuildContents(BuildCreativeModeTabContentsEvent event) {
-        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
-            event.accept(ItemInit.OLD_CHAIR_ITEM);
-        }
 
         if(event.getTab() == FISHINGMASTERS_TAB.get()) {
             event.accept(Items.FISHING_ROD);
