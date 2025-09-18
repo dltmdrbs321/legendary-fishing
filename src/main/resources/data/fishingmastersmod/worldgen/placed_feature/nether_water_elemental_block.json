@@ -1,0 +1,19 @@
+{
+  "feature": "fishingmastersmod:nether_water_elemental_block",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:height_range",
+      "heightmap": "OCEAN_FLOOR",
+      "height": {
+        "below_top": 10
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

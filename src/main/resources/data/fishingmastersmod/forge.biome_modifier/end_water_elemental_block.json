@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "features": "fishingmastersmod:end_water_elemental_block",
+  "biomes": "#minecraft:is_end",
+  "step":"underground_ores"
+}

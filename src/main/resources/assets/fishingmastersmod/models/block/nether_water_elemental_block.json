@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fishingmastersmod:block/nether_water_elemental_block"
+  }
+
+}

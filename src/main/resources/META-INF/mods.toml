@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[46,)"
+license="MIT"
+[[mods]]
+modId="fishingmastersmod"
+version="1.0.0"
+displayName="Fishing Masters Mod"
+description='''This is a fishingmod!'''
+
+[[dependencies.fishingmastersmod]]
+modId="forge"
+mandatory=true
+versionRange="[46,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fishingmastersmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20,1.21)"
+ordering="NONE"
+side="BOTH"

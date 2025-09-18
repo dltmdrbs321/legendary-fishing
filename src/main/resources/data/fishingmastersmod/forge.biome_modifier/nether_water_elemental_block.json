@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "features": "fishingmastersmod:nether_water_elemental_block",
+  "biomes": "#minecraft:is_nether",
+  "step":"underground_ores"
+}

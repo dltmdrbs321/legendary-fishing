@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "fishingmastersmod:block/test_block" }
+  }
+}
