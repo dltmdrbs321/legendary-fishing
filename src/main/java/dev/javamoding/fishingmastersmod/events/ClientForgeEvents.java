@@ -3,11 +3,19 @@ package dev.javamoding.fishingmastersmod.events;
 
 import dev.javamoding.fishingmastersmod.FishingMastersMod;
 import dev.javamoding.fishingmastersmod.client.ClientFishingState;
+import dev.javamoding.fishingmastersmod.init.ItemInit;
 import net.minecraft.client.Minecraft;
+import net.minecraft.world.level.ItemLike;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+
+import dev.javamoding.fishingmastersmod.networking.packet.EndMinigamePacket;
+import net.minecraftforge.registries.RegistryObject;
 
 @Mod.EventBusSubscriber(modid = FishingMastersMod.MODID, bus = Mod.EventBusSubscriber.Bus.FORGE, value = Dist.CLIENT)
 public class ClientForgeEvents {
@@ -69,6 +77,7 @@ public class ClientForgeEvents {
                 if (ClientFishingState.successGauge >= 100) {
                     // 성공! 미니게임을 종료합니다.
                     ClientFishingState.isMinigameActive = false;
+                    ItemStack reward = new ItemStack(ItemInit.FisherToken.get(), 1);
                     System.out.println("낚시 성공!"); // 테스트용 메시지
                     // TODO: 나중에 여기에 서버로 "낚시 성공했으니 아이템 주세요" 라는 패킷을 보내는 로직 추가
                 }
