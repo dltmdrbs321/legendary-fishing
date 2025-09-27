@@ -3,13 +3,28 @@ package dev.javamoding.fishingmastersmod.events;
 
 import dev.javamoding.fishingmastersmod.FishingMastersMod;
 import dev.javamoding.fishingmastersmod.client.ClientFishingState;
+<<<<<<< HEAD
 import net.minecraft.client.Minecraft;
+=======
+import dev.javamoding.fishingmastersmod.init.ItemInit;
+import net.minecraft.client.Minecraft;
+import net.minecraft.world.level.ItemLike;
+>>>>>>> a443917e72cbac69ea8ffa295b33e396e25e00e4
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+<<<<<<< HEAD
 import dev.javamoding.fishingmastersmod.networking.ModNetworking;
 import dev.javamoding.fishingmastersmod.networking.packet.EndMinigamePacket;
+=======
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+
+import dev.javamoding.fishingmastersmod.networking.packet.EndMinigamePacket;
+import net.minecraftforge.registries.RegistryObject;
+>>>>>>> a443917e72cbac69ea8ffa295b33e396e25e00e4
 
 @Mod.EventBusSubscriber(modid = FishingMastersMod.MODID, bus = Mod.EventBusSubscriber.Bus.FORGE, value = Dist.CLIENT)
 public class ClientForgeEvents {
@@ -71,8 +86,14 @@ public class ClientForgeEvents {
                 if (ClientFishingState.successGauge >= 100) {
                     // 성공! 미니게임을 종료합니다.
                     ClientFishingState.isMinigameActive = false;
+<<<<<<< HEAD
                     System.out.println("낚시 성공!"); // 테스트용 메시지
                     ModNetworking.sendToServer(new EndMinigamePacket(true));
+=======
+                    ItemStack reward = new ItemStack(ItemInit.FisherToken.get(), 1);
+                    System.out.println("낚시 성공!"); // 테스트용 메시지
+                    // TODO: 나중에 여기에 서버로 "낚시 성공했으니 아이템 주세요" 라는 패킷을 보내는 로직 추가
+>>>>>>> a443917e72cbac69ea8ffa295b33e396e25e00e4
                 }
 
                 // TODO: 여기에 타이머를 추가해서 시간이 다 되면 실패하도록 만들 수도 있습니다.

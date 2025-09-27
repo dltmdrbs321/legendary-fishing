@@ -2,6 +2,10 @@ package dev.javamoding.fishingmastersmod.events;
 
 import dev.javamoding.fishingmastersmod.FishingMastersMod;
 import dev.javamoding.fishingmastersmod.client.FishingHudOverlay;
+<<<<<<< HEAD
+=======
+
+>>>>>>> a443917e72cbac69ea8ffa295b33e396e25e00e4
 import dev.javamoding.fishingmastersmod.client.renderer.ChairRenderer;
 import dev.javamoding.fishingmastersmod.init.EntityInit;
 import net.minecraftforge.api.distmarker.Dist;
