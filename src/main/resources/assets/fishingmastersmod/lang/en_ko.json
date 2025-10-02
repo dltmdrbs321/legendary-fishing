@@ -1,14 +1,11 @@
 {
   "item.fishingmastersmod.fisher_token": "어부 주화",
   "item.fishingmastersmod.fisher_hat" : "어부 모자",
-<<<<<<< HEAD
   "item.fishingmastersmod.water_elemental_shard": "물의 원소 조각",
   "block.fishingmastersmod.old_chair": "낡은 의자",
   "block.fishingmastersmod.water_elemental_block": "물의 원소 블럭",
   "block.fishingmastersmod.deepslate_water_elemental_block": "심층 물의 원소 블럭",
   "block.fishingmastersmod.nether_water_elemental_block": "네더 물의 원소 블럭",
   "block.fishingmastersmod.end_water_elemental_block": "엔드 물의 원소 블럭",
-=======
->>>>>>> a443917e72cbac69ea8ffa295b33e396e25e00e4
 
 }
